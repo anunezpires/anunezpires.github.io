@@ -48,7 +48,8 @@ body {
 .article-container {
   background-color: #ffffff;
   color: #000000;
-  max-width: 850px; 
+  width: 100%;
+  max-width: 1000px; 
   margin: 0 auto; 
   padding: 50px 70px; 
   box-sizing: border-box;
@@ -92,8 +93,6 @@ body {
 .bordered-box p {
   margin: 0;                 
 }
-
-
 
 
 
